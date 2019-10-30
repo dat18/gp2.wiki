@@ -4,8 +4,8 @@
   - bigdicimalは警告のみで影響はないので無視してよい。
   - 参考： https://qiita.com/ponsuke0531/items/10daf4a3afc7f612f191
 - rbenvを使って、ruby2.6.5をグローバルに設定
-  - `rbenv versions`を実行して、rubyの2.6.5がグローバルになっているか確認。なっていない場合、以下の手順を確認
-  - https://qiita.com/nishina555/items/63ebd4a508a09c481150 
+  - https://qiita.com/nishina555/items/63ebd4a508a09c481150 を開く
+  - `rbenv versions`を実行してrubyの2.6.5がグローバルになっていることと、rbenvにパスを通しているかを確認
 - gemを更新
   - http://vdeep.net/rubyonrails-gem-update
   - `gem update bundler`までやる
